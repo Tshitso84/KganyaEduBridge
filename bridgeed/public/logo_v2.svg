@@ -1,0 +1,15 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <!-- The Institutional Pillar (University Navy) -->
+  <rect x="160" y="100" width="48" height="312" rx="4" fill="#000d21"/>
+  
+  <!-- The Academic pulse / Bridge (Protea Pink) -->
+  <path d="M190 280C190 280 250 120 380 120" stroke="#b22352" stroke-width="48" stroke-linecap="round"/>
+  <path d="M190 280C190 280 260 400 380 400" stroke="#19002c" stroke-width="40" stroke-linecap="round"/>
+  
+  <!-- The "Kganya" Glow (Protea Highlighter) -->
+  <circle cx="190" cy="280" r="28" fill="#fc5e88" />
+  
+  <!-- Subtle Editorial Serif Detail -->
+  <rect x="140" y="100" width="88" height="12" rx="2" fill="#000d21"/>
+  <rect x="140" y="400" width="88" height="12" rx="2" fill="#000d21"/>
+</svg>

@@ -1,0 +1,10 @@
+{
+  "name": "edubridge-root",
+  "private": true,
+  "scripts": {
+    "dev": "npm run dev --prefix bridgeed",
+    "build": "npm run build --prefix bridgeed",
+    "preview": "npm run preview --prefix bridgeed",
+    "install-all": "npm install && npm install --prefix bridgeed"
+  }
+}
